@@ -7,12 +7,35 @@ Family bakery in Jaipur’s C-Scheme baking fresh bread, eggless cakes & cookies
 ## What's on the site
 
 - `/` — Sunrise Bakery
-- `/menu/` — Menu & Prices
-- `/cakes/` — Custom Cakes
-- `/about/` — Our Story
-- `/faq/` — FAQ
-- `/contact/` — Contact & Visit
-- `/404/` — Page Not Found
+- `/menu.html` — Menu & Prices
+- `/cakes.html` — Custom Cakes
+- `/about.html` — Our Story
+- `/faq.html` — FAQ
+- `/contact.html` — Contact & Visit
+- `/404.html` — Page Not Found preview
+
+## Project structure
+
+Paths are relative to the site root (`/sunrise-bakery/` on GitHub Pages).
+
+| URL path | Source file |
+| --- | --- |
+| `/` | [index.html](index.html) |
+| `/menu.html` | [menu.html](menu.html) |
+| `/cakes.html` | [cakes.html](cakes.html) |
+| `/about.html` | [about.html](about.html) |
+| `/faq.html` | [faq.html](faq.html) |
+| `/contact.html` | [contact.html](contact.html) |
+| `/404.html` (preview) | [404.html](404.html) |
+
+- [manifest.json](manifest.json): Web app name, start URL, colors, and icons.
+- [sitemap.xml](sitemap.xml): Public page URLs for search engines.
+- [robots.txt](robots.txt): Crawler instructions and a link to the sitemap.
+- [.nojekyll](.nojekyll): Tells GitHub Pages to serve the files without Jekyll processing.
+- [.github/](.github/): GitHub issue and pull request templates.
+
+Each page keeps its CSS and JavaScript inline in its HTML file. For shared
+navigation or footer changes, check the other pages for the same markup.
 
 ## Features
 
